@@ -1,0 +1,11 @@
+{
+  "id": "dev.swarmprotocol.skills",
+  "name": "Swarm Agent Skills",
+  "version": "0.1.0",
+  "swarmApi": "^0.1.0",
+  "entrypoint": {
+    "type": "worker",
+    "url": "https://skills.swarmprotocol.fun/v0.1.0/worker.js"
+  },
+  "permissions": []
+}
